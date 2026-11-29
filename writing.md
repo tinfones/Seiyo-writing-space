@@ -35,5 +35,5 @@
 **简单来说，就是尊重二字吧，尊重事物尊重自己，知道事物有失自己终逝。**
 
 <p align="center">
-  <img src="/白毛.jpg" width="128">
+  <img src="Pic/白毛.jpg" width="128">
 </p>
