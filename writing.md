@@ -1,5 +1,5 @@
 <p align="center">
-  <strong>一款简单高效的视频下载辅助工具</strong>
+  <strong>2026.11月文章</strong>
 </p>
 
 # 工具观的某种偏激化应用
